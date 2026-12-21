@@ -1,4 +1,4 @@
-import { experience, profile } from "../data/portfolio"
+import { experience } from "../data/portfolio"
 import Section from "./Section"
 import styles from "./Experience.module.css"
 
