@@ -38,7 +38,7 @@ export const profile = {
 }
 
 export const skills: SkillGroup[] = [
-  { label: "Languages", items: ["TypeScript", "JavaScript", "SQL"] },
+  { label: "Languages", items: ["TypeScript", "JavaScript", "Python", "SQL"] },
   {
     label: "Frontend",
     items: ["React", "Next.js", "Tailwind CSS", "Framer Motion", "PWA"],

@@ -6,7 +6,7 @@ export default function Experience() {
   return (
     <Section id="experience" label="Experience" title="Where I've worked">
       <ol className={styles.timeline}>
-        {experience.map((role) => (
+        {experience.map(role => (
           <li key={role.company} className={styles.role}>
             <div className={styles.period}>{role.period}</div>
             <div className={styles.detail}>
@@ -25,7 +25,7 @@ export default function Experience() {
               </h3>
               <p className={styles.summary}>{role.summary}</p>
               <ul className={styles.points}>
-                {role.points.map((pt) => (
+                {role.points.map(pt => (
                   <li key={pt}>{pt}</li>
                 ))}
               </ul>
@@ -34,7 +34,7 @@ export default function Experience() {
         ))}
       </ol>
 
-      <a className={styles.resume} href={profile.resumeUrl} target="_blank" rel="noreferrer">
+      {/* <a className={styles.resume} href={profile.resumeUrl} target="_blank" rel="noreferrer">
         Download résumé
         <svg
           width="15"
@@ -49,7 +49,7 @@ export default function Experience() {
         >
           <path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" />
         </svg>
-      </a>
+      </a> */}
     </Section>
   )
 }
