@@ -24,11 +24,13 @@ export default function Experience() {
                 </span>
               </h3>
               <p className={styles.summary}>{role.summary}</p>
-              <ul className={styles.points}>
-                {role.points.map(pt => (
-                  <li key={pt}>{pt}</li>
-                ))}
-              </ul>
+              {role.points.length > 0 && (
+                <ul className={styles.points}>
+                  {role.points.map(pt => (
+                    <li key={pt}>{pt}</li>
+                  ))}
+                </ul>
+              )}
             </div>
           </li>
         ))}

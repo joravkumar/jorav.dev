@@ -27,7 +27,7 @@ export const profile = {
   title: "Senior Software Engineer",
   // Full-stack & AI-forward positioning
   tagline: "I build web applications and the AI systems behind them.",
-  bio: "Senior software engineer, 7+ years in enterprise SaaS. At Kochar Infotech I lead the architecture and scaling of a product used by 100+ companies and 10,000+ people, and I build its AI search: RAG pipelines, LLM features, and the APIs that keep them fast.",
+  bio: "Software Engineer III at American Express, building GSM technology and the AI that runs through it. Before Amex I spent 7 years in enterprise SaaS, leading the architecture of a product used by 100+ companies and building its RAG and LLM search.",
   location: "Gurgaon, India",
   email: "me@jorav.dev",
   resumeUrl: "/resume.pdf",
@@ -76,11 +76,20 @@ export const skills: SkillGroup[] = [
 
 export const experience: Role[] = [
   {
+    company: "American Express",
+    title: "Software Engineer III · SDE-3",
+    period: "Oct 2026 – Present",
+    summary:
+      "Working on GSM technology, with AI as a core part of the work.",
+    points: [],
+    href: "https://www.americanexpress.com/",
+  },
+  {
     company: "Kochar Infotech Ltd.",
     title: "Senior Software Engineer · SDE-3",
-    period: "Aug 2019 – Present",
+    period: "Aug 2019 – Oct 2026",
     summary:
-      "Promoted SDE-1 → SDE-2 → SDE-3. Lead architecture, performance, and scalability for a main revenue-generating SaaS product on AWS, and manage a team of 7+ engineers and interns.",
+      "Promoted SDE-1 → SDE-2 → SDE-3. Led architecture, performance, and scalability for a main revenue-generating SaaS product on AWS, and managed a team of 7+ engineers and interns.",
     points: [
       "Cut P95 API latency from 600ms to 320ms and raised throughput 40%+ (~5k requests/min at peak).",
       "Led the platform's shift from keyword search to a production RAG + LLM suite, improving retrieval accuracy 15%.",
@@ -137,7 +146,7 @@ export const workProjects: Project[] = [
     kind: "work",
     org: "Kochar Infotech Ltd.",
     blurb:
-      "A multi-tenant knowledge-management SaaS built on React and NestJS, used by 100+ enterprise customers. I own its RAG search (multilingual, including Arabic), its LLM authoring tools, and an MCP server that exposes its APIs to AI agents.",
+      "A multi-tenant knowledge-management SaaS built on React and NestJS, used by 100+ enterprise customers. I owned its RAG search (multilingual, including Arabic), its LLM authoring tools, and an MCP server that exposes its APIs to AI agents.",
     tags: ["React", "NestJS", "RAG", "Typesense", "LangChain"],
     href: "https://knowmax.ai",
   },
